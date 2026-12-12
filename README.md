@@ -75,4 +75,4 @@ Company history (About) · consultant portrait and biography · team photos · r
 - Dependencies unchanged. `npm audit` still reports react-router 6.x advisories (required by vite-react-ssg); `npm audit fix --force` was deliberately NOT run because it would break the build.
 
 ## 10. Animation notes
-Lenis driven by GSAP's ticker. Data-attribute animations (`data-split, data-reveal, data-stagger, data-clip, data-parallax, data-count, data-timeline, data-magnetic`) live in `src/animations/reveal.js`. Parallax and magnetic hover are desktop-only; all scroll animation is off with reduced motion.
+Lenis driven by GSAP's ticker. Data-attribute animations (`data-split, data-reveal, data-stagger, data-clip, data-parallax, data-count, data-timeline, data-magnetic`) live in `src/animations/reveal.js`. Parallax and magnetic hover are desktop-only; all scroll animation is off with reduced motion. 
